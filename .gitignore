@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+stock_monitor
+stock_monitor_cli
+
+# Logs
+logs/*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
